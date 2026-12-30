@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Neovim](https://neovim.io).
 
+![Flynt dark and light](assets/screenshot.png)
+
 ## Install
 
 ### lazy.nvim
