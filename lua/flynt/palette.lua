@@ -1,5 +1,5 @@
 -- Generated from palette.lua.tmpl by strike. Do not edit by hand.
--- Exposes dark and light Flynt 2.0 palette tables for highlight construction.
+-- Exposes dark and light Flynt palette tables for highlight construction.
 
 local M = {}
 
