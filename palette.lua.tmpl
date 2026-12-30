@@ -1,0 +1,83 @@
+---
+output: palette.lua
+---
+-- Generated from palette.lua.tmpl by strike. Do not edit by hand.
+-- Exposes dark and light Flynt 2.0 palette tables for highlight construction.
+
+local M = {}
+
+M.dark = {
+  bg           = "{{ .dark.bg }}",
+  bg2          = "{{ .dark.bg2 }}",
+  bg3          = "{{ .dark.bg3 }}",
+  bg4          = "{{ .dark.bg4 }}",
+  bg5          = "{{ .dark.bg5 }}",
+  tx           = "{{ .dark.tx }}",
+  tx2          = "{{ .dark.tx2 }}",
+  tx3          = "{{ .dark.tx3 }}",
+  tx4          = "{{ .dark.tx4 }}",
+  tx5          = "{{ .dark.tx5 }}",
+  ember        = "{{ .dark.ember }}",
+  clay         = "{{ .dark.clay }}",
+  amber        = "{{ .dark.amber }}",
+  moss         = "{{ .dark.moss }}",
+  fern         = "{{ .dark.fern }}",
+  teal         = "{{ .dark.teal }}",
+  delft        = "{{ .dark.delft }}",
+  iris         = "{{ .dark.iris }}",
+  plum         = "{{ .dark.plum }}",
+  rose         = "{{ .dark.rose }}",
+  ember_bright = "{{ shade .dark.shades "ember" "300" }}",
+  clay_bright  = "{{ shade .dark.shades "clay" "300" }}",
+  amber_bright = "{{ shade .dark.shades "amber" "300" }}",
+  moss_bright  = "{{ shade .dark.shades "moss" "300" }}",
+  fern_bright  = "{{ shade .dark.shades "fern" "300" }}",
+  teal_bright  = "{{ shade .dark.shades "teal" "300" }}",
+  delft_bright = "{{ shade .dark.shades "delft" "300" }}",
+  iris_bright  = "{{ shade .dark.shades "iris" "300" }}",
+  plum_bright  = "{{ shade .dark.shades "plum" "300" }}",
+  rose_bright  = "{{ shade .dark.shades "rose" "300" }}",
+  diff_add     = "{{ shade .dark.shades "moss" "950" }}",
+  diff_change  = "{{ shade .dark.shades "clay" "950" }}",
+  diff_delete  = "{{ shade .dark.shades "ember" "950" }}",
+  diff_text    = "{{ shade .dark.shades "amber" "900" }}",
+}
+
+M.light = {
+  bg           = "{{ .light.bg }}",
+  bg2          = "{{ .light.bg2 }}",
+  bg3          = "{{ .light.bg3 }}",
+  bg4          = "{{ .light.bg4 }}",
+  bg5          = "{{ .light.bg5 }}",
+  tx           = "{{ .light.tx }}",
+  tx2          = "{{ .light.tx2 }}",
+  tx3          = "{{ .light.tx3 }}",
+  tx4          = "{{ .light.tx4 }}",
+  tx5          = "{{ .light.tx5 }}",
+  ember        = "{{ .light.ember }}",
+  clay         = "{{ .light.clay }}",
+  amber        = "{{ .light.amber }}",
+  moss         = "{{ .light.moss }}",
+  fern         = "{{ .light.fern }}",
+  teal         = "{{ .light.teal }}",
+  delft        = "{{ .light.delft }}",
+  iris         = "{{ .light.iris }}",
+  plum         = "{{ .light.plum }}",
+  rose         = "{{ .light.rose }}",
+  ember_bright = "{{ shade .light.shades "ember" "700" }}",
+  clay_bright  = "{{ shade .light.shades "clay" "700" }}",
+  amber_bright = "{{ shade .light.shades "amber" "700" }}",
+  moss_bright  = "{{ shade .light.shades "moss" "700" }}",
+  fern_bright  = "{{ shade .light.shades "fern" "700" }}",
+  teal_bright  = "{{ shade .light.shades "teal" "700" }}",
+  delft_bright = "{{ shade .light.shades "delft" "700" }}",
+  iris_bright  = "{{ shade .light.shades "iris" "700" }}",
+  plum_bright  = "{{ shade .light.shades "plum" "700" }}",
+  rose_bright  = "{{ shade .light.shades "rose" "700" }}",
+  diff_add     = "{{ shade .light.shades "moss" "50" }}",
+  diff_change  = "{{ shade .light.shades "clay" "50" }}",
+  diff_delete  = "{{ shade .light.shades "ember" "50" }}",
+  diff_text    = "{{ shade .light.shades "amber" "100" }}",
+}
+
+return M
